@@ -1,0 +1,30 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.block1 {
+    min-height: 1000px;
+    background: rgb(255, 238, 0);
+}
+
+.block2 {
+    min-height: 1000px;
+    background: rgb(233, 88, 88);
+}
+
+.block3 {
+    min-height: 1000px;
+    background: rgb(14, 252, 161);
+}
+
+footer {
+    background: rgb(123, 246, 255);
+    display: flex;
+}
+
+header {
+    background: rgb(123, 246, 255);
+    display: flex;
+    text-align: justify;
+}
+
